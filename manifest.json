@@ -1,0 +1,68 @@
+{
+  "study_id": "AS-029",
+  "title": "All-Sky Gaia DR4 Changing-Look Active Galactic Nuclei, Synchronized 10-Year Mid-Infrared Dust Echoes, and the Host-Galaxy C* Deletion Systematic",
+  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "published": "2026-12-07",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 2435,
+      "sha256": "cb9c8ebae91b4778b9f7810d42448786cb72f34b660ae66054390eaa55c57b1c"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 648,
+      "sha256": "9f18b711ae46887503fd7243e614d42032c31861304d441982f012961f38d5e5"
+    },
+    {
+      "path": "figures/fig1_allsky_clagn_dust_echoes_and_cstar_trap.png",
+      "bytes": 1326088,
+      "sha256": "084a3af3ed8bf80b3ad4669124e71856ccf43f3e623fd6f61d0ecea9e3e12a3e"
+    },
+    {
+      "path": "figures/fig2_synchronized_ztf_neowise_lightcurves.png",
+      "bytes": 1635554,
+      "sha256": "7d6b1e6b30dfa5b9a12dfd4afd18116318c2e6969e8dfc0358992d9223a96769"
+    },
+    {
+      "path": "figures/gold12_host_galaxy_cutout_sheet.png",
+      "bytes": 2392317,
+      "sha256": "0ca498c0c80d7160d141ec41bd558317dbfc07e68122acc98ad1647649f68736"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1116,
+      "sha256": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 22522,
+      "sha256": "8da6927cb5165537069192b729bbe2ac75984aaa74030645d2ec94bd10dab52f"
+    },
+    {
+      "path": "tables/as029_blind_recoveries.csv",
+      "bytes": 5498,
+      "sha256": "4330e13a105f82ff38287703f2c866c53e1b7c2e2cbf752d5c5ba66f335fe87f"
+    },
+    {
+      "path": "tables/as029_cstar_host_systematic.csv",
+      "bytes": 558,
+      "sha256": "35092602b2262c06897510e27d408ad5350e6d463d7758c7ba9f0bf634a72a7c"
+    },
+    {
+      "path": "tables/as029_vetted85_dust_echo_catalog.csv",
+      "bytes": 22807,
+      "sha256": "6f152db1cbb0bbbf38c75e2fec63eb99e30ddb93936304153ab812239d947f6a"
+    },
+    {
+      "path": "tables/gold12_changing_look_agn.csv",
+      "bytes": 4571,
+      "sha256": "aa51d0bda602c58e0e94fe7f980384a09d3f03cd598997cb05bf3283b74ab346"
+    },
+    {
+      "path": "verify_as029.py",
+      "bytes": 8773,
+      "sha256": "c46cf7f7168f03efb9ab0ab915a99f6ab50fc2cbf2cd2ccd2f54aac86e2b0dbe"
+    }
+  ]
+}

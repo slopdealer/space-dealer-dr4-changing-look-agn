@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "All-Sky Gaia DR4 Changing-Look Active Galactic Nuclei, Synchronized 10-Year Mid-Infrared Dust Echoes, and the Host-Galaxy C* Deletion Systematic (AS-029)"
+message: "If you use these catalogs, light-curve lag measurements, or verification scripts, please cite this study."
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: 2026-12-07
+version: 1.0.0
+license: MIT
+url: "https://slopdealer.com/research/papers/as-029/"
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-changing-look-agn"
