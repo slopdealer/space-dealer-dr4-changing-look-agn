@@ -3,6 +3,8 @@
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
 **Study ID:** `AS-029` | **Paper:** https://slopdealer.com/research/papers/as-029/ | **Published:** 2026-12-07
 
+> **Correction notice (9 December 2026).** 4 objects are relabelled after a SIMBAD re-check; prior designations are credited for 14 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Abstract
 
 
@@ -125,3 +127,28 @@ This work makes use of public data from the European Space Agency (ESA) mission 
 - Bellm, E. C., et al. (2019), *The Zwicky Transient Facility: System Overview, Performance, and First Results*, PASP 131, 018002.
 - Merloni, A., et al. (2024), *The SRG/eROSITA all-sky survey: First X-ray catalogues and data release of the western Galactic hemisphere*, A&A 682, A34.
 - Ricci, C., & Trakhtenbrot, B. (2023), *Changing-look Active Galactic Nuclei*, Nature Astronomy 7, 1282.
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 18 objects with a specific SIMBAD type or at least five references: **2** are already known in the literature as the same kind of object and are now listed as independent recoveries, not discoveries; **2** are identified in the literature as a different kind of object, which offers a conventional explanation for the reported signal, and are now listed as under review; **14** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `3663023851224876288` | CL-AGN Cand DR4 876288 | 2MASS J13373137+0035289 | BL Lac object | 26 | **Under Review (Known Object).** The literature identifies this object as BL Lac blazar in Roma-BZCAT, MIRONG mid-IR outburst source (SIMBAD: 2MASS J13373137+0035289, 26 references). That prior classification offers a conventional explanation for the signal reported here. |
+| `3715057822397260928` | CL-AGN Cand DR4 260928 | [VV2006] J134438.3+053711 | quasar | 22 | **Known Object (Independent Recovery).** Already in the literature as SDSS quasar in changing-look quasar candidate follow-up (SIMBAD: [VV2006] J134438.3+053711, 22 references). This row is an independent recovery, not a new discovery. |
+| `1153107704324936576` | CL-AGN Cand DR4 936576 | 2MASX J15044035+0107351 | Seyfert 2 galaxy | 10 | **Known Object (Independent Recovery).** Already in the literature as Seyfert in MIRONG sample, studied as TDE or changing-look AGN (SIMBAD: 2MASX J15044035+0107351, 10 references). This row is an independent recovery, not a new discovery. |
+| `5104091786847148672` | CL-AGN Cand DR4 148672 | 1RXS J030245.8-192437 | blazar | 2 | **Under Review (Known Object).** The literature identifies this object as high-synchrotron-peaked blazar 1RXS J030245.8-192437 (SIMBAD: 1RXS J030245.8-192437, 2 references). That prior classification offers a conventional explanation for the signal reported here. |
+| `3264001662641379456` | CL-AGN Cand DR4 379456 | 2MASX J03272990-0059589 | Seyfert 1 galaxy | 19 | Status unchanged. |
+| `3578610804507702656` | CL-AGN Cand DR4 702656 | ICRF J123215.8-101525 | quasar | 17 | Status unchanged. |
+| `3897208867184931200` | CL-AGN J114537.8+052225 | 2MASS J11453774+0522248 | quasar | 17 | Status unchanged. |
+| `3697458420810620800` | CL-AGN Cand DR4 620800 | 2MASS J12114108-0213506 | quasar | 15 | Status unchanged. |
+| `5065613140483437824` | CL-AGN Cand DR4 437824 | QSO B0245-3014 | quasar | 14 | Status unchanged. |
+| `6201534138040469120` | CL-AGN Cand DR4 469120 | LEDA 613950 | Seyfert 1 galaxy | 9 | Status unchanged. |
+| `3543489478242874240` | CL-AGN J114032.4-200039 | 6dFGS gJ114032.3-200039 | active galactic nucleus | 4 | Status unchanged. |
+| `6108180790479669888` | CL-AGN Cand DR4 669888 | LEDA 529701 | radio galaxy | 2 | Status unchanged. |
+| `5004530802794013184` | CL-AGN Cand DR4 013184 | Gaia DR3 5004530802794013184 | cataclysmic variable candidate | 1 | Status unchanged. |
+| `2342241585737033856` | CL-AGN Cand DR4 033856 | 2dFGRS TGS286Z142 | galaxy | 1 | Status unchanged. |
+| `3546344467561202304` | CL-AGN Cand DR4 202304 | Gaia DR3 3546344467561202304 | cataclysmic variable candidate | 1 | Status unchanged. |
+| `4919734473195460736` | CL-AGN Cand DR4 460736 | Gaia DR3 4919734473195460736 | active galactic nucleus | 1 | Status unchanged. |
+| `4871656785378552064` | CL-AGN Cand DR4 552064 | Gaia DR3 4871656785378552064 | active galactic nucleus | 1 | Status unchanged. |
+| `4550787745858278144` | CL-AGN J173818.1+184126 | Gaia DR3 4550787745858278144 | active galactic nucleus | 1 | Status unchanged. |
