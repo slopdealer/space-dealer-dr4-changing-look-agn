@@ -7,6 +7,8 @@
 
 > **Correction notice (9 December 2026).** 4 objects are relabelled after a SIMBAD re-check; prior designations are credited for 14 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Standard checks notice (9 December 2026).** 1 object is relabelled after standard astronomical checks; a note is added for 1 object. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Abstract
 
 
@@ -154,3 +156,12 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 | `4919734473195460736` | CL-AGN Cand DR4 460736 | Gaia DR3 4919734473195460736 | active galactic nucleus | 1 | Status unchanged. |
 | `4871656785378552064` | CL-AGN Cand DR4 552064 | Gaia DR3 4871656785378552064 | active galactic nucleus | 1 | Status unchanged. |
 | `4550787745858278144` | CL-AGN J173818.1+184126 | Gaia DR3 4550787745858278144 | active galactic nucleus | 1 | Status unchanged. |
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 2 objects of this study are affected: **1** is now listed as under review because a decisive check failed; for **1** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `6686201264445233280` | CL-AGN Cand DR4 233280 | **Under Review (Failed Standard Check)** (was Vetted Candidate (Batch 1)) | The claim uses the W1 - W2 = 0.8 line, but W2 = 15.31 is fainter than the 15.05 limit where that line is valid, and it also fails the Assef R90 AGN test. |
+| `6201534138040469120` | CL-AGN Cand DR4 469120 | Unchanged: Known Object (Independent Recovery) | A known narrow-line Seyfert 1 galaxy (Chen et al. 2018) with radio data; the changing-look behaviour is our candidate interpretation. A neighbouring Gaia source lies 2.85 arcsec away (1.91 mag fainter), close enough for blended light to affect this object's photometry. |
