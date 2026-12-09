@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "All-Sky Gaia DR4 Changing-Look Active Galactic Nuclei, Synchronized 10-Year Mid-Infrared Dust Echoes, and the Host-Galaxy C* Deletion Systematic (AS-029)"
+title: "Photometric Changing-Look AGN Candidates in Gaia DR4 with Mid-Infrared Echoes, and Host-Galaxy Losses from the Stellar C* Cut (AS-029)"
 message: "If you use these catalogs, light-curve lag measurements, or verification scripts, please cite this study."
 type: dataset
 authors:
