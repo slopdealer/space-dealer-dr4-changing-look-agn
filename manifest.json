@@ -6,13 +6,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2416,
-      "sha256": "136016dc32f49560e309fec7cc2eb3e562970031bff4a7cdafb40be16bde189c"
+      "bytes": 1890,
+      "sha256": "c5da41c09973ce1aeb5a6133e26ac99885602a345a978edd49691fb9cfe5877b"
     },
     {
       "path": "CITATION.cff",
       "bytes": 629,
-      "sha256": "c5e8f2265922302e7aa5341e94fffd9c54fac48bcfc44c94efa596bb805a66c8"
+      "sha256": "fe20ac4027e3cf2d2c012a5a9cc1ce8ae4b8af2a13a79b1d0140482d90c9571b"
     },
     {
       "path": "figures/fig1_allsky_clagn_dust_echoes_and_cstar_trap.png",
