@@ -1,5 +1,7 @@
 # Photometric Changing-Look AGN Candidates in Gaia DR4 with Mid-Infrared Echoes, and Host-Galaxy Losses from the Stellar C* Cut (AS-029)
 
+Zenodo DOI (latest version): [10.5281/zenodo.24955429](https://doi.org/10.5281/zenodo.24955429)
+
 > **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  

@@ -6,13 +6,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 1890,
-      "sha256": "c5da41c09973ce1aeb5a6133e26ac99885602a345a978edd49691fb9cfe5877b"
+      "bytes": 1892,
+      "sha256": "97811c18807110d4a4a6b9e04b0ff7f84182689a76d711a5b171b59f6ba32377"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 629,
-      "sha256": "fe20ac4027e3cf2d2c012a5a9cc1ce8ae4b8af2a13a79b1d0140482d90c9571b"
+      "bytes": 664,
+      "sha256": "522d443b39d08cf4bc423ee7e1cd8e6c9c22c14af94a0b98b1aaf821969ead3a"
     },
     {
       "path": "figures/fig1_allsky_clagn_dust_echoes_and_cstar_trap.png",
@@ -36,8 +36,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 31076,
-      "sha256": "5cf7fa1fa06f0264e7061edaf5181bc8470bd6ea4231a4b11079f7df77abb9af"
+      "bytes": 31173,
+      "sha256": "7b577f3d0e28bbba54904b3a13a2d1086d2e2aa20e2a3fcba89f9f74e14bc380"
     },
     {
       "path": "tables/as029_blind_recoveries.csv",

@@ -1,7 +1,7 @@
 {
   "title": "Photometric Changing-Look AGN Candidates in Gaia DR4 with Mid-Infrared Echoes, and Host-Galaxy Losses from the Stellar C* Cut (AS-029)",
   "upload_type": "dataset",
-  "description": "Screens 1,966,371 Gaia DR4 vari_agn light curves against NEOWISE, ZTF, eROSITA, radio surveys and imaging and presents 12 radio-quiet galactic nuclei (Gaia redshifts about 0.24 to 0.46) whose large optical changes are followed by mid-infrared changes, as photometric changing-look AGN candidates. None has a second spectrum showing broad lines appear or vanish, three were already catalogued as AGN or quasars, and the optical-to-infrared lags rest on 9 to 14 WISE visits with no uncertainties. Of 33 further candidates, three are known blazars or radio-loud quasars and nine more are catalogued Seyferts, quasars, Gaia alerts or galaxies. Applying the stellar C* > 0.45 cut removes 87 of 96 extreme low-redshift vari_agn sources, confirming that host galaxies inflate the BP/RP flux excess (Riello et al. 2021). Version 1.1.0 (2026-12-09) carries the revised title and summary, a correction notice with cross-references to earlier work and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-029/",
+  "description": "Screens 1,966,371 Gaia DR4 vari_agn light curves against NEOWISE, ZTF, eROSITA, radio surveys and imaging and presents 12 radio-quiet galactic nuclei (Gaia redshifts about 0.24 to 0.46) whose large optical changes are followed by mid-infrared changes, as photometric changing-look AGN candidates. None has a second spectrum showing broad lines appear or vanish, three were already catalogued as AGN or quasars, and the optical-to-infrared lags rest on 9 to 14 WISE visits with no uncertainties. Of 33 further candidates, three are known blazars or radio-loud quasars and nine more are catalogued Seyferts, quasars, Gaia alerts or galaxies. Applying the stellar C* > 0.45 cut removes 87 of 96 extreme low-redshift vari_agn sources, confirming that host galaxies inflate the BP/RP flux excess (Riello et al. 2021). The corrected table adds 36 SIMBAD counterparts, bringing the total to 46 of 85 candidates. Three headline objects have known AGN counterparts. Their proposed changing-look behaviour needs spectroscopy. Full paper: https://slopdealer.com/research/papers/as-029/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -28,5 +28,6 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-09"
+  "publication_date": "2026-12-11",
+  "version": "1.1.1"
 }
