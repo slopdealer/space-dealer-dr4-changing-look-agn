@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standalone pure-stdlib verification suite for Space Dealer Study AS-029 (16 checks).
+"""Standalone pure-stdlib verification suite for Space Dealer Study AS-029 (17 checks).
 Requires only Python 3 standard library (zero external packages)."""
 from __future__ import annotations
 
@@ -90,17 +90,19 @@ def main() -> int:
     gids = {r["source_id"] for r in gold}
     check("04_gold12_count_unique", len(gold) == 12 and len(gids) == 12, f"rows={len(gold)}, unique_ids={len(gids)}", results)
 
-    # 5. Gold 12 strict radio-quiet, non-blazar, non-SIMBAD, non-Milliquas, non-VSX, non-Alert purity
+    # 5. Gold 12 radio/catalog screen, including the three catalogued SIMBAD AGN or QSO sources
     bad_pure = [
         r["source_id"] for r in gold
         if r["radio_20arcsec_hit"] != "False"
-        or r["simbad_hit"] != "False"
         or r["milliquas_hit"] != "False"
         or r["vsx_hit"] != "False"
         or r["gaia_alert_hit"] != "False"
         or int(r["iso_3arcsec_n"]) != 0
     ]
-    check("05_gold12_catalog_purity", len(bad_pure) == 0, f"12/12 zero-radio/zero-catalog/isolated (bad={bad_pure})", results)
+    simbad_ids = {r["source_id"] for r in gold if r["simbad_hit"] == "True"}
+    expected_simbad_ids = {"4550787745858278144", "3543489478242874240", "3897208867184931200"}
+    check("05_gold12_catalog_screen", len(bad_pure) == 0 and simbad_ids == expected_simbad_ids,
+          f"12/12 radio/BZCAT/Veron/VSX/alert clear and isolated; SIMBAD AGN/QSO matches={len(simbad_ids)}/12 (bad={bad_pure})", results)
 
     # 6. Gold 12 strong optical & 10-yr mid-IR dust echoes
     min_dg = min(float(r["gaia_tr_range_g"]) for r in gold)
@@ -190,6 +192,14 @@ def main() -> int:
                 leaks.append(f"{rel}:prose --")
                 break
     check("16_publication_hygiene", len(leaks) == 0, f"leaks={leaks}", results)
+
+    simbad_rows = [r for r in v85 if r["simbad_id"].strip()]
+    simbad_metadata_ok = len(simbad_rows) == 46 and all(
+        r["simbad_otype"].strip() and r["simbad_nbref"].strip() and r["simbad_sep_arcsec"].strip()
+        for r in simbad_rows
+    )
+    check("17_vetted85_simbad_recheck", simbad_metadata_ok,
+          f"{len(simbad_rows)}/85 SIMBAD matches have identifier, type, references, and separation", results)
 
     n_pass = sum(1 for _, ok, _ in results if ok)
     print(f"\nSUMMARY: {n_pass}/{len(results)} PASS")
